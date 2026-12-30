@@ -1,0 +1,4 @@
+- **garment**: may mặc
+- **circulate**: lưu thông, lưu thông, cho lưu hành, cho phát hành, chuyền tay nhau, đi lại, lưu hành
+- **economize**: tiết kiệm
+- **peninsula’s southernmost portion**: phần cực nam của bán đảo

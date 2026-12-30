@@ -1,0 +1,2 @@
+- **tastefully**: trang nhã
+- **penguin**: chim cánh cụt
